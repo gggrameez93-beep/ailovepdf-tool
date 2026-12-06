@@ -73,6 +73,18 @@ Every tool above is also available in Spanish, French, German, Brazilian Portugu
 
 The blog publishes practical PDF guides, step-by-step tutorials and privacy explainers in all 6 languages (English, Spanish, French, German, Brazilian Portuguese, Arabic), each under that language's /blog/ path.
 
+Key guides:
+
+- [What is AiLovePDF? Zero-Knowledge Client-Side PDF Architecture](https://www.ailovepdf.site/blog/what-is-ailovepdf-zero-knowledge-client-side-pdf/) — what AiLovePDF is, who founded it, and how its no-upload architecture works.
+- [PDF Tools Without Uploading Files: How Browser-Based Processing Works](https://www.ailovepdf.site/blog/pdf-tools-without-uploading-files/) — how PDF tools can process files entirely in the browser, and the airplane-mode test that proves no upload happens.
+- [PDF Too Large to Email? 5 Fixes That Actually Work](https://www.ailovepdf.site/blog/pdf-too-large-to-email/) — email attachment limits (Gmail 25 MB, Outlook ~20 MB) and five ways to shrink a PDF to fit.
+- [How to Compress a PDF to 1MB Free Online](https://www.ailovepdf.site/blog/how-to-compress-pdf-to-1mb-free-online/)
+- Spanish: [Herramientas PDF sin subir archivos](https://www.ailovepdf.site/es/blog/herramientas-pdf-sin-subir-archivos/), [Mi PDF es muy pesado para enviar](https://www.ailovepdf.site/es/blog/mi-pdf-es-muy-pesado-para-enviar-como-reducir-su-tamano/)
+- French: [Outils PDF sans téléversement](https://www.ailovepdf.site/fr/blog/outils-pdf-sans-televersement/), [Mon PDF est trop volumineux pour l'e-mail](https://www.ailovepdf.site/fr/blog/mon-pdf-est-trop-volumineux-pour-un-email-comment-reduire-sa-taille/)
+- German: [PDF-Tools ohne Upload](https://www.ailovepdf.site/de/blog/pdf-tools-ohne-upload/), [PDF zu groß für die E-Mail?](https://www.ailovepdf.site/de/blog/pdf-zu-gross-fuer-die-e-mail-so-verkleinern-sie-die-datei/)
+- Brazilian Portuguese: [Ferramentas de PDF sem enviar arquivos](https://www.ailovepdf.site/pt-br/blog/ferramentas-de-pdf-sem-enviar-arquivos/), [PDF muito grande para anexar no e-mail](https://www.ailovepdf.site/pt-br/blog/pdf-muito-grande-para-anexar-no-email-o-que-fazer/)
+- Arabic: [أدوات PDF بدون رفع الملفات](https://www.ailovepdf.site/ar/blog/adawat-pdf-bidun-rafa-al-milaffat/), [ضغط ملف PDF إلى أقل من 1 ميجا للإرسال بالبريد الإلكتروني](https://www.ailovepdf.site/ar/blog/daght-pdf-ila-aqall-min-1-mb-lil-bareed-al-iliktruni/)
+
 ## Guides and information
 
 - [PDF Guide](https://www.ailovepdf.site/pdf-guide/)
